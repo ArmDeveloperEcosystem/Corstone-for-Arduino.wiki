@@ -15,3 +15,4 @@
 1. Click the `Upload` button to run the sketch.
    1. This will launch the Corstone-300 Fixed Virtual Platform (FVP)
 1. The Corstone-300 FVP will launch, and the right most virtual LED will blink on and off.
+1. You can close the Corstone-300 FVP by click on the `X` on the top right corner of the window.
