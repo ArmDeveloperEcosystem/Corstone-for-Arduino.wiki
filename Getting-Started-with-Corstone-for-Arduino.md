@@ -1,4 +1,3 @@
-# Getting Started with Corstone for Arduino
 
 ## Requirements
 
