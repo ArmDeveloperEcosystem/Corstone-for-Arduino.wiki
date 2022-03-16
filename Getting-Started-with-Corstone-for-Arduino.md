@@ -62,7 +62,7 @@ ssh  -i <path/your/pair/key.pem> -L 5901:localhost:5901 ubuntu@<Public IPv4 DNS>
 
 ## Next steps
 
- 1. Blink Virtual LED
+ 1. [Blink Virtual LED](Blink-Virtual-LED)
 
 ## Additional Resources
 
